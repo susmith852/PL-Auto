@@ -48,7 +48,7 @@ test.describe("CheckOut Page Tests", () => {
         await expect(elements.successMsg).toBeVisible();
     })
 
-    test('Validate the success message',async({page})=>{
+    test('Validate the success message-- This done from PL-Auto',async({page})=>{
         const message = await finalPage.getSuccessMessageText();
         expect(message).toBe("Thank you for your order!");
     })
