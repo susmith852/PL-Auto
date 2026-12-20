@@ -53,7 +53,7 @@ test.describe("CheckOut Page Tests", () => {
         expect(message).toBe("Thank you for your order!");
     })
 
-    test("Validate Back Button", async({page})=>{
+    test("Validate Back Button -- Changed by Susmith 20-12-2026", async({page})=>{
 
         await finalPage.clickOnBackToButton();
         await expect(page).toHaveURL("https://www.saucedemo.com/inventory.html");
